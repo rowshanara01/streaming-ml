@@ -2,7 +2,7 @@
 
 Real-time fraud scoring. Transactions flow through Kafka; an online-learning model scores each event as it arrives and then learns from its label, with no batch retraining.
 
-#### How it works
+#### How it works ####
 1. `producer.py` publishes synthetic transactions (about 5% fraud) to the `transactions` topic.
 2. `consumer.py` reads each event, predicts a risk score, publishes it to `risk-scores`, then updates the model with `learn_one`.
 3. Running accuracy is printed as the stream progresses.
