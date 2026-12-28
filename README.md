@@ -1,4 +1,4 @@
-# Streaming ML with Kafka
+#### Streaming ML with Kafka
 
 Real-time fraud scoring. Transactions flow through Kafka; an online-learning model scores each event as it arrives and then learns from its label, with no batch retraining.
 
